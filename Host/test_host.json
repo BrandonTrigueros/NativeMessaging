@@ -1,0 +1,9 @@
+{
+  "name": "com.test.echo",
+  "description": "Prueba basica de conexion",
+  "path": "C:\\TestNativeMessaging\\Host\\echo_host.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://pjlbifgmebfbecojkiankkgikkdncemf/"
+  ]
+}

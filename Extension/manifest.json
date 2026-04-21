@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Hosts Blocker",
+  "version": "1.0",
+  "description": "Bloquea sitios web modificando el archivo hosts",
+  "permissions": [
+    "activeTab",
+    "nativeMessaging",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
